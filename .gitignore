@@ -1,0 +1,15 @@
+# Dependencies
+basket-app/node_modules/
+
+# Builds
+basket-app/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.DS_Store
+Thumbs.db
+
